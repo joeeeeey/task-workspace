@@ -249,3 +249,7 @@ launch-prompt.md   = next session startup prompt
 `.task-workspace/` 默认保持本地状态；只有明确需要团队共享 task record 时才手动调整。
 
 这就是它稳定的原因：模型可以忘，但 task workspace 和 `/tmp` code workspace 不会忘。
+
+## 许可证
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。

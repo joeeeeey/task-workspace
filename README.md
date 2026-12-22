@@ -275,3 +275,7 @@ task-workspace/
 - Prefer stable external state over hidden chat memory.
 - Make handoff boring and deterministic.
 - Never store secrets in `.task-workspace/`.
+
+## License
+
+This project is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
